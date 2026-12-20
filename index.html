@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aperture Works | Precision Optical Engineering</title>
+  <meta name="description" content="Aperture Works designs and manufactures custom optical assemblies for medical, aerospace and research teams.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23e8a33d' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23e8a33d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="#top">Aperture<span>Works</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#capabilities">Capabilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+          <li class="nav-item"><a class="btn btn-accent" href="#contact">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- Hero: text on the left, 3D lens assembly on the right -->
+    <header class="hero" id="top">
+      <div class="hero-visual" aria-hidden="true">
+        <canvas id="lensCanvas"></canvas>
+        <div class="static-lens"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-lg-7">
+            <p class="eyebrow reveal">Optical engineering since 2004</p>
+            <h1 class="reveal">Every element, <em>placed to the micron.</em></h1>
+            <p class="lead reveal">We design and build custom lens assemblies for surgical imaging, satellites and laboratory instruments. Scroll to watch an assembly come apart.</p>
+            <div class="d-flex flex-wrap gap-3 reveal">
+              <a class="btn btn-accent btn-lg" href="#contact">Start a project</a>
+              <a class="btn btn-ghost btn-lg" href="#capabilities">See capabilities</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="reveal">A small team that treats tolerance as a promise.</h2>
+          </div>
+          <div class="col-lg-6 offset-lg-1">
+            <p class="reveal">Aperture Works is a 60-person engineering firm. We take a requirement such as "resolve this detail at this distance, in this temperature range" and deliver a tested assembly, not just a drawing.</p>
+            <p class="reveal">Our clients are medical device makers, space agencies and university labs. They come to us when off-the-shelf optics stop being good enough.</p>
+          </div>
+        </div>
+        <div class="row stats text-center g-4" id="stats">
+          <div class="col-6 col-md-3 reveal"><strong data-count="20">0</strong><span>Years of practice</span></div>
+          <div class="col-6 col-md-3 reveal"><strong data-count="340">0</strong><span>Assemblies shipped</span></div>
+          <div class="col-6 col-md-3 reveal"><strong data-count="12">0</strong><span>Countries served</span></div>
+          <div class="col-6 col-md-3 reveal"><strong data-count="99">0</strong><span>% first-pass yield</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="capabilities">
+      <div class="container">
+        <h2 class="reveal">Capabilities</h2>
+        <ol class="capability-list">
+          <li class="reveal"><span class="num">01</span><div><h3>Lens design</h3><p>Optical modelling, tolerance analysis and thermal simulation before any glass is cut.</p></div></li>
+          <li class="reveal"><span class="num">02</span><div><h3>Precision manufacturing</h3><p>Grinding, polishing and coating in a controlled cleanroom, with every element inspected.</p></div></li>
+          <li class="reveal"><span class="num">03</span><div><h3>Assembly and testing</h3><p>Active alignment, vibration and vacuum testing, delivered with a full measurement report.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <h2 class="reveal">How a project runs</h2>
+        <div class="row g-4 process">
+          <div class="col-md-6 col-lg-3 reveal"><b>Brief</b><p>We agree on performance targets and constraints.</p></div>
+          <div class="col-md-6 col-lg-3 reveal"><b>Design</b><p>Models, prototypes and a clear tolerance budget.</p></div>
+          <div class="col-md-6 col-lg-3 reveal"><b>Build</b><p>Manufacture and alignment in our own facility.</p></div>
+          <div class="col-md-6 col-lg-3 reveal"><b>Verify</b><p>Environmental testing and a signed-off report.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="reveal">Tell us what you need to see.</h2>
+            <p class="reveal">Describe the application and we will reply within two working days.</p>
+          </div>
+          <div class="col-lg-6 offset-lg-1 reveal">
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label class="form-label" for="name">Name</label>
+                <input class="form-control" id="name" name="name" type="text" autocomplete="name" required>
+                <div class="field-error" id="name-error" role="alert"></div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="email">Work email</label>
+                <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                <div class="field-error" id="email-error" role="alert"></div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="message">Project details</label>
+                <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                <div class="field-error" id="message-error" role="alert"></div>
+              </div>
+              <button class="btn btn-accent btn-lg" type="submit">Send enquiry</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; 2026 Aperture Works (fictional company)</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
